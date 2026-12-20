@@ -13,10 +13,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.5](../../releases/tag/v1.5)**. Corrige los cuelgues al hablar con los
-alumnos del instituto que llevan a la profesora Saeko y al escribir nombres de 8 letras, y
-revisa todos los diálogos del juego para que ninguno agote la memoria de dibujo de texto (ver
-«Cambios»).
+Última versión **[v1.6](../../releases/tag/v1.6)**. Los nombres de los templos de Acuario, Escorpio, Leo y Tauro ya aparecen en castellano al acercarse a ellos en el mapa. Se han corregido tanto los rótulos cortos como los largos de los cuatro lugares.
 
 | Parte | Estado |
 |---|---|
@@ -46,6 +43,10 @@ Se quedan como en el original:
 - Los logotipos de las tiendas del mapa.
 
 ### Comprobaciones y trabajo pendiente
+
+En la v1.5 el extractor había pasado por alto esos ocho campos en las variantes del mapa de la ciudad. La verificación del disco detecta los ocho en la versión anterior y comprueba los 140 campos de los seis distritos en la v1.6. Se probaron las rutinas de dibujo y el arranque en Beetle PSX. Queda comprobar la llegada a los cuatro templos en partida.
+
+Un jugador nos confirmó que completó la v1.5 en SwanStation sin cuelgues. Gracias por el aviso y por compartir el resultado.
 
 Se ha jugado en emulador desde una partida nueva hasta el patio de la primera mazmorra del
 instituto Seven Sisters. Se han comprobado:
@@ -106,6 +107,7 @@ Limitaciones conocidas:
 
 ## Cambios
 
+- **v1.6** (20-12-2026). Los nombres de los templos de Acuario, Escorpio, Leo y Tauro ya aparecen en castellano al acercarse a ellos en el mapa. Se han corregido tanto los rótulos cortos como los largos de los cuatro lugares.
 - **v1.5** (08-10-2026):
   - Corregido el cuelgue al hablar con los alumnos del instituto que llevan a la profesora Saeko
     (plantas 1F, 2F y 3F): algunas páginas tenían más letras de las que el juego puede dibujar a
@@ -187,7 +189,7 @@ Limitaciones conocidas:
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "original.bin" parche.xdelta "Persona 2 - Tsumi (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`26abe7bdac2844e7d2ac585fb0055d3f`** (v1.5).
+5. Comprueba que el BIN resultante tiene el MD5 **`31afa39d767058f8c8f3c18d930c048d`** (v1.6).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Tsumi (ES).cue`:
 
    ```
@@ -199,6 +201,8 @@ Limitaciones conocidas:
 7. Carga el CUE en tu emulador y empieza una partida nueva.
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
+
+SHA-256 del parche v1.6 — `4d303f34a231f52d754962bb93bd8bc1be152f494bfb520b1c6704f34121bbc2`
 
 ## Aviso
 
