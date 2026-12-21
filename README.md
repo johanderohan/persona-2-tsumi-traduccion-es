@@ -13,7 +13,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión **[v1.6](../../releases/tag/v1.6)**. Los nombres de los templos de Acuario, Escorpio, Leo y Tauro ya aparecen en castellano al acercarse a ellos en el mapa. Se han corregido tanto los rótulos cortos como los largos de los cuatro lugares.
+Última versión **[v1.7](../../releases/tag/v1.7)**. Corregido el nombre de Yukki en los paneles del grupo. Se han ajustado los perfiles, el análisis de demonios y las fichas de Personas. También se ha ampliado el selector de distritos para que quepan nombres como Rengedai.
 
 | Parte | Estado |
 |---|---|
@@ -44,7 +44,7 @@ Se quedan como en el original:
 
 ### Comprobaciones y trabajo pendiente
 
-En la v1.5 el extractor había pasado por alto esos ocho campos en las variantes del mapa de la ciudad. La verificación del disco detecta los ocho en la versión anterior y comprueba los 140 campos de los seis distritos en la v1.6. Se probaron las rutinas de dibujo y el arranque en Beetle PSX. Queda comprobar la llegada a los cuatro templos en partida.
+En Beetle PSX se han probado el comienzo de una partida, el guardado y la recarga tras reiniciar. Las pruebas dirigidas de los menús incluyen a Yukino, Manannan y Eros. La placa de combate y los seis distritos se han comprobado en los datos del disco. Falta verlos en una partida normal.
 
 Un jugador nos confirmó que completó la v1.5 en SwanStation sin cuelgues. Gracias por el aviso y por compartir el resultado.
 
@@ -99,13 +99,14 @@ incidencia con una captura.
 
 Limitaciones conocidas:
 
-- En la cabecera de las ranuras de guardado solo caben unas 6 letras por nombre. Con
-  nombres más largos, como «Tatsuya», el nombre y el apodo se solapan.
+- La lista de partidas muestra el nombre y el apodo. El apellido se conserva en la partida. El bloqueo al guardar comunicado por un jugador sigue pendiente. No se ha reproducido en estas pruebas.
 - Los estados alterados se muestran con abreviaturas de tres letras (MUE, VEN, DOR, CON…)
   sobre el nombre del personaje, en el mismo sitio que los kanji originales.
 - En la placa de nombre de «Tatsuya» se ve una raya oscura de 1 píxel junto a la T.
 
 ## Cambios
+
+- **v1.7** (21-12-2026). Corregido el nombre de Yukki en los paneles del grupo. Se han ajustado los perfiles, el análisis de demonios y las fichas de Personas. También se ha ampliado el selector de distritos para que quepan nombres como Rengedai. Se ha corregido el solape de nombres en la lista de partidas.
 
 - **v1.6** (20-12-2026). Los nombres de los templos de Acuario, Escorpio, Leo y Tauro ya aparecen en castellano al acercarse a ellos en el mapa. Se han corregido tanto los rótulos cortos como los largos de los cuatro lugares.
 - **v1.5** (08-10-2026):
@@ -189,7 +190,7 @@ Limitaciones conocidas:
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "original.bin" parche.xdelta "Persona 2 - Tsumi (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`31afa39d767058f8c8f3c18d930c048d`** (v1.6).
+5. Comprueba que el BIN resultante tiene el MD5 **`f1904b72b3aaa31c9fcbd76ef744c7b4`** (v1.7).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Tsumi (ES).cue`:
 
    ```
@@ -198,11 +199,11 @@ Limitaciones conocidas:
        INDEX 01 00:00:00
    ```
 
-7. Carga el CUE en tu emulador y empieza una partida nueva.
+7. Carga el CUE en tu emulador. Puedes empezar una partida nueva o continuar desde la tarjeta de memoria. Evita los estados rápidos de versiones anteriores.
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.6 — `4d303f34a231f52d754962bb93bd8bc1be152f494bfb520b1c6704f34121bbc2`
+SHA-256 del parche v1.7 — `ce0e0b1a9101b7fb418b87a1f0164f5c6c8fdb375b5d19647df65c3a56d09fa3`
 
 ## Aviso
 
