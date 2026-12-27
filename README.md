@@ -13,7 +13,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión **[v1.7](../../releases/tag/v1.7)**. Corregido el nombre de Yukki en los paneles del grupo. Se han ajustado los perfiles, el análisis de demonios y las fichas de Personas. También se ha ampliado el selector de distritos para que quepan nombres como Rengedai.
+Última versión **[v1.8](../../releases/tag/v1.8)**. Se han ajustado doce mensajes de la tarjeta de memoria. El aviso de comprobación ya cabe en el cuadro al cargar y al guardar. También se han acortado los mensajes de formato, espacio insuficiente y errores de tarjeta.
 
 | Parte | Estado |
 |---|---|
@@ -44,7 +44,9 @@ Se quedan como en el original:
 
 ### Comprobaciones y trabajo pendiente
 
-En Beetle PSX se han probado el comienzo de una partida, el guardado y la recarga tras reiniciar. Las pruebas dirigidas de los menús incluyen a Yukino, Manannan y Eros. La placa de combate y los seis distritos se han comprobado en los datos del disco. Falta verlos en una partida normal.
+En Beetle PSX se probó una partida nueva, la carga de una partida de la 1.5, el guardado en tarjetas vacías y usadas y la recarga tras reiniciar. También se comprobó el aviso de espacio insuficiente y se formateó una tarjeta virtual de prueba. El bloqueo al guardar comunicado por otro jugador sigue sin reproducirse.
+
+En la 1.7, las pruebas dirigidas de los menús incluyen a Yukino, Manannan y Eros. La placa de combate y los seis distritos se han comprobado en los datos del disco. Falta verlos en una partida normal.
 
 Un jugador nos confirmó que completó la v1.5 en SwanStation sin cuelgues. Gracias por el aviso y por compartir el resultado.
 
@@ -106,6 +108,7 @@ Limitaciones conocidas:
 
 ## Cambios
 
+- **v1.8** (27-12-2026). Se han ajustado doce mensajes de la tarjeta de memoria. El aviso de comprobación ya cabe en el cuadro al cargar y al guardar. También se han acortado los mensajes de formato, espacio insuficiente y errores de tarjeta.
 - **v1.7** (21-12-2026). Corregido el nombre de Yukki en los paneles del grupo. Se han ajustado los perfiles, el análisis de demonios y las fichas de Personas. También se ha ampliado el selector de distritos para que quepan nombres como Rengedai. Se ha corregido el solape de nombres en la lista de partidas.
 
 - **v1.6** (20-12-2026). Los nombres de los templos de Acuario, Escorpio, Leo y Tauro ya aparecen en castellano al acercarse a ellos en el mapa. Se han corregido tanto los rótulos cortos como los largos de los cuatro lugares.
@@ -190,7 +193,7 @@ Limitaciones conocidas:
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "original.bin" parche.xdelta "Persona 2 - Tsumi (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`f1904b72b3aaa31c9fcbd76ef744c7b4`** (v1.7).
+5. Comprueba que el BIN resultante tiene el MD5 **`1ae5e98960459a5070176cfa574664b0`** (v1.8).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Persona 2 - Tsumi (ES).cue`:
 
    ```
@@ -203,7 +206,7 @@ Limitaciones conocidas:
 
 Aplica el parche sobre el **BIN japonés original**, no sobre una copia ya parcheada.
 
-SHA-256 del parche v1.7 — `ce0e0b1a9101b7fb418b87a1f0164f5c6c8fdb375b5d19647df65c3a56d09fa3`
+SHA-256 del parche v1.8 — `2134969ae3f4c78715808bf75ddfeb9e4bd5d3e2e570b246b12d2eb45e3edcda`
 
 ## Aviso
 
